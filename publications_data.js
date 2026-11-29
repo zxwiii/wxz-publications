@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年11月29日
+ * 成果总量: 202 篇 | 更新时间: 2026年11月30日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -238,7 +238,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "1",
     "pages": "e16096",
     "doi": "10.1002/advs.202516096",
-    "citations": 20,
+    "citations": 21,
     "is_featured": true,
     "is_esi": false,
     "is_first": false,
@@ -1196,7 +1196,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "128538",
     "doi": "10.1016/j.polymer.2025.128538",
-    "citations": 1,
+    "citations": 2,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1679,7 +1679,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "11",
     "pages": "8694-8719",
     "doi": "10.1021/acscatal.4c01449",
-    "citations": 148,
+    "citations": 149,
     "is_featured": false,
     "is_esi": true,
     "is_first": false,
@@ -1863,7 +1863,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "144414",
     "doi": "10.1016/j.jclepro.2024.144414",
-    "citations": 13,
+    "citations": 14,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2754,7 +2754,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "2",
     "pages": "2591-2599",
     "doi": "10.1016/j.ceramint.2022.09.239",
-    "citations": 29,
+    "citations": 30,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2964,7 +2964,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "164521",
     "doi": "10.1016/j.scitotenv.2023.164521",
-    "citations": 28,
+    "citations": 29,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3173,7 +3173,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "240-248",
     "doi": "10.1016/j.jmst.2021.12.006",
-    "citations": 234,
+    "citations": 235,
     "is_featured": false,
     "is_esi": true,
     "is_first": false,
@@ -3428,7 +3428,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "7",
     "pages": "2857-2870",
     "doi": "10.1007/s11164-022-04750-5",
-    "citations": 31,
+    "citations": 32,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
