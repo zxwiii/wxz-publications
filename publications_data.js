@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月04日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月05日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -306,7 +306,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "12",
     "pages": "12354-12365",
     "doi": "10.1021/acsnano.5c02303",
-    "citations": 27,
+    "citations": 28,
     "is_featured": true,
     "is_esi": false,
     "is_first": false,
@@ -802,7 +802,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "139876",
     "doi": "10.1016/j.jhazmat.2025.139876",
-    "citations": 2,
+    "citations": 3,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1035,7 +1035,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "40",
     "pages": "e202506470",
     "doi": "10.1002/anie.202506470",
-    "citations": 43,
+    "citations": 44,
     "is_featured": true,
     "is_esi": false,
     "is_first": false,
@@ -2275,7 +2275,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "108848",
     "doi": "10.1016/j.agee.2023.108848",
-    "citations": 35,
+    "citations": 36,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3081,7 +3081,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "121540",
     "doi": "10.1016/j.apcatb.2022.121540",
-    "citations": 202,
+    "citations": 203,
     "is_featured": true,
     "is_esi": true,
     "is_first": false,
