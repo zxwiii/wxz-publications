@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月13日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月14日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -80,7 +80,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "111666",
     "doi": "10.1016/j.nanoen.2025.111666",
-    "citations": 6,
+    "citations": 7,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -917,7 +917,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "9",
     "pages": "545",
     "doi": "10.1007/s11270-025-08173-x",
-    "citations": 7,
+    "citations": 8,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1104,7 +1104,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "44",
     "pages": "e202515736",
     "doi": "10.1002/anie.202515736",
-    "citations": 30,
+    "citations": 31,
     "is_featured": true,
     "is_esi": false,
     "is_first": false,
@@ -1475,7 +1475,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "12",
     "pages": "773",
     "doi": "10.1007/s11270-024-07580-w",
-    "citations": 6,
+    "citations": 7,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1610,7 +1610,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "148587",
     "doi": "10.1016/j.cej.2024.148587",
-    "citations": 24,
+    "citations": 25,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1656,7 +1656,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "20",
     "pages": "9307-9314",
     "doi": "10.1021/acs.inorgchem.4c01144",
-    "citations": 19,
+    "citations": 20,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2684,7 +2684,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "109648",
     "doi": "10.1016/j.diamond.2022.109648",
-    "citations": 36,
+    "citations": 37,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2964,7 +2964,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "164521",
     "doi": "10.1016/j.scitotenv.2023.164521",
-    "citations": 29,
+    "citations": 30,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3428,7 +3428,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "7",
     "pages": "2857-2870",
     "doi": "10.1007/s11164-022-04750-5",
-    "citations": 32,
+    "citations": 33,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
