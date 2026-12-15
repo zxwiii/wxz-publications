@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月14日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月15日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -103,7 +103,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "124536",
     "doi": "10.1016/j.renene.2025.124536",
-    "citations": 20,
+    "citations": 22,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1218,7 +1218,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "126247",
     "doi": "10.1016/j.envpol.2025.126247",
-    "citations": 5,
+    "citations": 6,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1747,7 +1747,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "30",
     "pages": "11308-11318",
     "doi": "10.1021/acssuschemeng.4c03052",
-    "citations": 29,
+    "citations": 30,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1885,7 +1885,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "456-473",
     "doi": "10.1016/j.ijhydene.2024.11.270",
-    "citations": 31,
+    "citations": 32,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2365,7 +2365,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "1",
     "pages": "69",
     "doi": "10.1007/s42773-023-00268-0",
-    "citations": 32,
+    "citations": 33,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2478,7 +2478,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "36",
     "pages": "2307192",
     "doi": "10.1002/advs.202307192",
-    "citations": 116,
+    "citations": 117,
     "is_featured": true,
     "is_esi": true,
     "is_first": false,
@@ -4167,7 +4167,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "820-834",
     "doi": "10.1016/j.jhazmat.2019.03.080",
-    "citations": 438,
+    "citations": 439,
     "is_featured": false,
     "is_esi": true,
     "is_first": false,
