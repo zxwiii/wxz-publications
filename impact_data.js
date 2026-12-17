@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 学术影响力大屏核心数据 (模块一)
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月17日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月18日
  */
 window.WXZ_IMPACT = {
   "scholar": {
@@ -12,7 +12,7 @@ window.WXZ_IMPACT = {
   },
   "stats": {
     "total_publications": 202,
-    "total_citations": 6928,
+    "total_citations": 6938,
     "h_index": 44,
     "avg_citations_per_paper": 34.3,
     "featured_count": 12,
@@ -48,12 +48,12 @@ window.WXZ_IMPACT = {
     {
       "year": 2021,
       "publications": 14,
-      "citations": 793
+      "citations": 795
     },
     {
       "year": 2022,
       "publications": 25,
-      "citations": 1463
+      "citations": 1465
     },
     {
       "year": 2023,
@@ -63,17 +63,17 @@ window.WXZ_IMPACT = {
     {
       "year": 2024,
       "publications": 38,
-      "citations": 1091
+      "citations": 1092
     },
     {
       "year": 2025,
       "publications": 51,
-      "citations": 593
+      "citations": 596
     },
     {
       "year": 2026,
       "publications": 11,
-      "citations": 83
+      "citations": 85
     }
   ],
   "topics_distribution": {
@@ -141,6 +141,6 @@ window.WXZ_IMPACT = {
       "count": 2
     }
   ],
-  "updated_at": "2026年12月17日",
+  "updated_at": "2026年12月18日",
   "source": "Clarivate Web of Science (核心合集)"
 };

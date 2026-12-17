@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月17日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月18日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -103,7 +103,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "124536",
     "doi": "10.1016/j.renene.2025.124536",
-    "citations": 22,
+    "citations": 23,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -216,7 +216,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "124741",
     "doi": "10.1016/j.renene.2025.124741",
-    "citations": 19,
+    "citations": 20,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -419,7 +419,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "123134",
     "doi": "10.1016/j.renene.2025.123134",
-    "citations": 23,
+    "citations": 24,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -711,7 +711,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "1",
     "pages": "504",
     "doi": "10.1186/s13287-025-04614-w",
-    "citations": 14,
+    "citations": 15,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1104,7 +1104,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "44",
     "pages": "e202515736",
     "doi": "10.1002/anie.202515736",
-    "citations": 31,
+    "citations": 32,
     "is_featured": true,
     "is_esi": false,
     "is_first": false,
@@ -1952,7 +1952,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "1",
     "pages": "280-292",
     "doi": "10.1007/s11356-023-31215-y",
-    "citations": 20,
+    "citations": 21,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3081,7 +3081,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "121540",
     "doi": "10.1016/j.apcatb.2022.121540",
-    "citations": 203,
+    "citations": 205,
     "is_featured": true,
     "is_esi": true,
     "is_first": false,
@@ -3587,7 +3587,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "125072",
     "doi": "10.1016/j.jclepro.2020.125072",
-    "citations": 173,
+    "citations": 175,
     "is_featured": false,
     "is_esi": true,
     "is_first": false,
