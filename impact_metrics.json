@@ -8,9 +8,9 @@
   },
   "stats": {
     "total_publications": 202,
-    "total_citations": 6938,
+    "total_citations": 6944,
     "h_index": 44,
-    "avg_citations_per_paper": 34.3,
+    "avg_citations_per_paper": 34.4,
     "featured_count": 12,
     "esi_count": 7,
     "role_count": 113
@@ -34,12 +34,12 @@
     {
       "year": 2019,
       "publications": 6,
-      "citations": 774
+      "citations": 775
     },
     {
       "year": 2020,
       "publications": 6,
-      "citations": 458
+      "citations": 459
     },
     {
       "year": 2021,
@@ -49,7 +49,7 @@
     {
       "year": 2022,
       "publications": 25,
-      "citations": 1465
+      "citations": 1467
     },
     {
       "year": 2023,
@@ -59,12 +59,12 @@
     {
       "year": 2024,
       "publications": 38,
-      "citations": 1092
+      "citations": 1093
     },
     {
       "year": 2025,
       "publications": 51,
-      "citations": 596
+      "citations": 597
     },
     {
       "year": 2026,
@@ -137,6 +137,6 @@
       "count": 2
     }
   ],
-  "updated_at": "2026年12月18日",
+  "updated_at": "2026年12月19日",
   "source": "Clarivate Web of Science (核心合集)"
 }
