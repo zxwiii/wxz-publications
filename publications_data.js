@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月20日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月21日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -103,7 +103,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "124536",
     "doi": "10.1016/j.renene.2025.124536",
-    "citations": 23,
+    "citations": 24,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -419,7 +419,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "123134",
     "doi": "10.1016/j.renene.2025.123134",
-    "citations": 24,
+    "citations": 25,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -733,7 +733,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "5",
     "pages": "117832",
     "doi": "10.1016/j.jece.2025.117832",
-    "citations": 11,
+    "citations": 12,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1770,7 +1770,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "174178",
     "doi": "10.1016/j.scitotenv.2024.174178",
-    "citations": 41,
+    "citations": 42,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2544,7 +2544,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "138938",
     "doi": "10.1016/j.chemosphere.2023.138938",
-    "citations": 47,
+    "citations": 48,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3428,7 +3428,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "7",
     "pages": "2857-2870",
     "doi": "10.1007/s11164-022-04750-5",
-    "citations": 33,
+    "citations": 34,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3587,7 +3587,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "125072",
     "doi": "10.1016/j.jclepro.2020.125072",
-    "citations": 175,
+    "citations": 176,
     "is_featured": false,
     "is_esi": true,
     "is_first": false,
@@ -3610,7 +3610,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "21",
     "pages": "3281-3298",
     "doi": "10.1002/asia.202100884",
-    "citations": 45,
+    "citations": 46,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
