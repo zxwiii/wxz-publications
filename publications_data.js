@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月21日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月22日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -35,7 +35,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "106620",
     "doi": "10.1016/j.apsoil.2025.106620",
-    "citations": 0,
+    "citations": 1,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -125,7 +125,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "123243",
     "doi": "10.1016/j.envres.2025.123243",
-    "citations": 4,
+    "citations": 5,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -283,7 +283,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "18",
     "pages": "15972-15981",
     "doi": "10.1021/acscatal.5c04589",
-    "citations": 43,
+    "citations": 44,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -711,7 +711,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "1",
     "pages": "504",
     "doi": "10.1186/s13287-025-04614-w",
-    "citations": 15,
+    "citations": 16,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -966,7 +966,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "150052",
     "doi": "10.1016/j.ijhydene.2025.150052",
-    "citations": 27,
+    "citations": 28,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1035,7 +1035,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "40",
     "pages": "e202506470",
     "doi": "10.1002/anie.202506470",
-    "citations": 44,
+    "citations": 45,
     "is_featured": true,
     "is_esi": false,
     "is_first": false,
@@ -1656,7 +1656,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "20",
     "pages": "9307-9314",
     "doi": "10.1021/acs.inorgchem.4c01144",
-    "citations": 20,
+    "citations": 21,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -2067,7 +2067,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "69-76",
     "doi": "10.1016/j.ijhydene.2023.12.295",
-    "citations": 17,
+    "citations": 18,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -4029,7 +4029,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "1263-1269",
     "doi": "10.1016/j.solener.2020.10.051",
-    "citations": 31,
+    "citations": 32,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
