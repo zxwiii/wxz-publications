@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月22日
+ * 成果总量: 202 篇 | 更新时间: 2026年12月23日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -711,7 +711,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "1",
     "pages": "504",
     "doi": "10.1186/s13287-025-04614-w",
-    "citations": 16,
+    "citations": 17,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
