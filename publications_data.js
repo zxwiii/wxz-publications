@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 论文成果展示与多维检索核心数据 (模块二)
- * 成果总量: 202 篇 | 更新时间: 2026年12月31日
+ * 成果总量: 199 篇 | 更新时间: 2027年01月01日
  */
 window.WXZ_PUBLICATIONS = [
   {
@@ -576,7 +576,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "10",
     "pages": "2354",
     "doi": "10.3390/agronomy15102354",
-    "citations": 4,
+    "citations": 5,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1632,7 +1632,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "175787",
     "doi": "10.1016/j.scitotenv.2024.175787",
-    "citations": 19,
+    "citations": 20,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1839,7 +1839,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "176341",
     "doi": "10.1016/j.scitotenv.2024.176341",
-    "citations": 22,
+    "citations": 23,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1863,7 +1863,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "144414",
     "doi": "10.1016/j.jclepro.2024.144414",
-    "citations": 14,
+    "citations": 15,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -1930,7 +1930,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "4",
     "pages": "956-965",
     "doi": "10.1021/acsestengg.3c00517",
-    "citations": 22,
+    "citations": 23,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3289,7 +3289,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "2",
     "pages": "1527-1534",
     "doi": "10.15244/pjoes/143293",
-    "citations": 46,
+    "citations": 47,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -3822,7 +3822,7 @@ window.WXZ_PUBLICATIONS = [
     "issue": "",
     "pages": "129651",
     "doi": "10.1016/j.jclepro.2021.129651",
-    "citations": 114,
+    "citations": 115,
     "is_featured": false,
     "is_esi": false,
     "is_first": false,
@@ -4482,28 +4482,6 @@ window.WXZ_PUBLICATIONS = [
     "_raw_date": 2013
   },
   {
-    "id": 7,
-    "title": "Synthesis of NanoTiO2/CTMAB -Expanded Perlite Applied to the Degradation of Methyl Orange",
-    "authors": "Wang, Xiao-zhi, Gao, Qian-qian, Zhao, Hai-tao, Feng, Ke, Guo, Rong",
-    "journal": "Mechanical and Aerospace Engineering, Pts 1-7",
-    "year": 2012,
-    "volume": "110-116",
-    "issue": "",
-    "pages": "3801-+",
-    "doi": "10.4028/www.scientific.net/AMM.110-116.3801",
-    "citations": 2,
-    "is_featured": false,
-    "is_esi": false,
-    "is_first": true,
-    "is_corresponding": true,
-    "top_journal": null,
-    "top_weight": 0,
-    "topics": [
-      "光催化与环境材料"
-    ],
-    "_raw_date": 2012
-  },
-  {
     "id": 6,
     "title": "Preparation and Characterization of Organo-bentonites Modified by Different Surfactants",
     "authors": "Zhou, Xiaojian, Wang, Xiaozhi, Jin, Cuili, Zhao, Bin, Yan, Feng, Feng, Ke",
@@ -4524,52 +4502,6 @@ window.WXZ_PUBLICATIONS = [
       "光催化与环境材料"
     ],
     "_raw_date": 2012
-  },
-  {
-    "id": 5,
-    "title": "Immobilization of nano-TiO2 on Expanded Perlite for Photocatalytic Degradation of Rhodamine B",
-    "authors": "Wang, Xiao-zhi, Yong, Wei-wei, Yin, Wei-qin, Feng, Ke, Guo, Rong",
-    "journal": "Mechanical and Aerospace Engineering, Pts 1-7",
-    "year": 2012,
-    "volume": "110-116",
-    "issue": "",
-    "pages": "3795-+",
-    "doi": "10.4028/www.scientific.net/AMM.110-116.3795",
-    "citations": 2,
-    "is_featured": false,
-    "is_esi": false,
-    "is_first": true,
-    "is_corresponding": true,
-    "top_journal": null,
-    "top_weight": 0,
-    "topics": [
-      "光催化与环境材料",
-      "重金属吸附与修复"
-    ],
-    "_raw_date": 2012
-  },
-  {
-    "id": 4,
-    "title": "The impact of free-air CO2 enrichment (FACE) on microelements concentration in soil solution in the rice season (Retracted Article)",
-    "authors": "Wang, Xiaozhi, Yin, Weiqin, Zhao, Haitao, Feng, Ke, Zhu, Jianguo",
-    "journal": "2011 International Conference on Energy and Environmental Science-Icees 2011",
-    "year": 2011,
-    "volume": "11",
-    "issue": "",
-    "pages": "4019-4024",
-    "doi": "10.1016/j.egypro.2011.10.795",
-    "citations": 0,
-    "is_featured": false,
-    "is_esi": false,
-    "is_first": true,
-    "is_corresponding": true,
-    "top_journal": null,
-    "top_weight": 0,
-    "topics": [
-      "高级氧化与铁循环",
-      "土壤生态与碳氮循环"
-    ],
-    "_raw_date": 2011
   },
   {
     "id": 3,

@@ -1,6 +1,6 @@
 /**
  * 王小治教授课题组 · 学术影响力大屏核心数据 (模块一)
- * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2026年12月31日
+ * 数据源自: Clarivate Web of Science 核心合集 | 更新时间: 2027年01月01日
  */
 window.WXZ_IMPACT = {
   "scholar": {
@@ -11,13 +11,13 @@ window.WXZ_IMPACT = {
     "wos_profile": "https://www.webofscience.com/wos/author/record/PDX-5463-2025"
   },
   "stats": {
-    "total_publications": 202,
-    "total_citations": 6988,
+    "total_publications": 199,
+    "total_citations": 6991,
     "h_index": 45,
-    "avg_citations_per_paper": 34.6,
+    "avg_citations_per_paper": 35.1,
     "featured_count": 12,
     "esi_count": 7,
-    "role_count": 113
+    "role_count": 110
   },
   "year_trend": [
     {
@@ -48,12 +48,12 @@ window.WXZ_IMPACT = {
     {
       "year": 2021,
       "publications": 14,
-      "citations": 799
+      "citations": 800
     },
     {
       "year": 2022,
       "publications": 25,
-      "citations": 1471
+      "citations": 1472
     },
     {
       "year": 2023,
@@ -63,12 +63,12 @@ window.WXZ_IMPACT = {
     {
       "year": 2024,
       "publications": 38,
-      "citations": 1102
+      "citations": 1106
     },
     {
       "year": 2025,
       "publications": 51,
-      "citations": 611
+      "citations": 612
     },
     {
       "year": 2026,
@@ -77,11 +77,11 @@ window.WXZ_IMPACT = {
     }
   ],
   "topics_distribution": {
-    "光催化与环境材料": 83,
+    "光催化与环境材料": 81,
     "生物炭与多孔材料": 65,
-    "高级氧化与铁循环": 87,
-    "重金属吸附与修复": 77,
-    "土壤生态与碳氮循环": 50,
+    "高级氧化与铁循环": 86,
+    "重金属吸附与修复": 76,
+    "土壤生态与碳氮循环": 49,
     "新兴污染物与健康": 30
   },
   "top_journals": [
@@ -141,6 +141,6 @@ window.WXZ_IMPACT = {
       "count": 2
     }
   ],
-  "updated_at": "2026年12月31日",
+  "updated_at": "2027年01月01日",
   "source": "Clarivate Web of Science (核心合集)"
 };
